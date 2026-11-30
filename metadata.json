@@ -1,0 +1,6 @@
+{
+  "name": "Flow Tracker",
+  "description": "Application de suivi menstruel locale et confidentielle : calendrier, prédictions de cycle et ovulation, historique et protection par code PIN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
